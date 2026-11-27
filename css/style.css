@@ -1,0 +1,164 @@
+@charset "utf-8";
+
+* {padding: 0; margin: 0;}
+a {text-decoration: inherit; color: inherit;}
+img {max-width: 100%;}
+ul {list-style: none;}
+html {background: #fff; color: #333;}
+
+/* style */
+#wrap {
+    width: 100%; height: 950px;
+}
+#wrap .container {
+    display: flex;
+}
+#wrap .container header {
+    width: 200px;
+    background: #f58f19;
+}
+#wrap .container header > h1 {
+    margin:20px 0;
+}
+#wrap .container header > h1 a {}
+#wrap .container header > h1 a img {}
+#wrap .container header > .gnb {
+    width: 160px; margin: 0 auto;
+}
+#wrap .container header > .gnb > li {}
+#wrap .container header > .gnb > li > a {
+    width: 160px; height: 40px;
+    display: flex; align-items: center;
+    font-size: 1.2rem; font-weight: 600;
+    color: #fff;
+}
+#wrap .container header > .gnb > li .lnb {
+    height: 0; overflow: hidden;
+    transition: all 0.6s ease 0s;
+}
+#wrap .container header > .gnb li:hover .lnb {
+    height: 140px; background: #fff;
+}
+#wrap .container header > .gnb li:hover > a {
+    background: #000; color: #fff;
+} 
+#wrap .container header > .gnb > li .lnb li {}
+#wrap .container header > .gnb > li .lnb li a {
+    width: 160px; height: 30px;
+    display: flex; align-items: center;
+}
+/* slide */
+#wrap .contents {
+    width: calc(100% - 200px);
+}
+#wrap .contents .slide_wrap {
+    width: 100%; height: 400px;
+    overflow: hidden;
+    position: relative;    
+}
+#wrap .contents .slide_wrap .slide_wrapper {
+    width: 100%; height: 300%;
+    transition: all 0.6s ease 0s;
+}
+#wrap .contents .slide_wrap .slide_wrapper .slide {
+    width: 100%; height: 33.333%;
+}
+#wrap .contents .slide_wrap .slide_wrapper .slide img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+}
+/* 바로가기 */
+.direct {
+    position: absolute; right: 0; top: 0;
+    background: #fff; text-align: center; z-index: 999;
+}
+.direct > ul {}
+.direct > ul > li {}
+.direct > ul > li a {}
+.direct > ul > li p {}
+
+
+/* 배너 */
+.banner {
+    width: 100%; height: 200px;
+    display: flex; justify-content: space-between;
+    align-items: center;
+    background: #555; color: #fff;
+    padding: 0 30px; box-sizing: border-box;
+}
+.banner > img {}
+.banner > .b_txt {}
+.banner > .b_txt > h2 {}
+.banner > .b_txt > p {}
+.banner > a {}
+.banner > a > img {}
+/* tab_menu */
+.tab_menu {
+    width: 100%; height: 250px;
+    background: #eee;
+    padding: 20px; box-sizing: border-box;
+}
+.tab_menu .tabs {
+    display: flex; margin-bottom: 20px;
+}
+.tab_menu .tabs a {
+    padding: 10px 20px;
+}
+.tab_menu .tabs a.active {
+    background: #f58f19; color: #fff;
+}
+.tab_menu .tab_contents {}
+.tab_menu .tab_contents .notice {
+    display: none;
+}
+.tab_menu .tab_contents .notice.active {
+    display: block;
+}
+.tab_menu .tab_contents .notice > li {
+    display: flex; justify-content: space-between;
+    border-bottom: 1px solid #000; line-height: 1.5;
+    margin-bottom: 10px;
+}
+.tab_menu .tab_contents .notice > li a {}
+.tab_menu .tab_contents .notice > li span {}
+.tab_menu .tab_contents .gallery {
+    display: none; justify-content: space-between;
+}
+.tab_menu .tab_contents .gallery.active {
+    display: flex;
+}
+.tab_menu .tab_contents .gallery > li {}
+.tab_menu .tab_contents .gallery > li a {}
+.tab_menu .tab_contents .gallery > li a img {}
+/* footer */
+footer {
+    display: flex; justify-content: space-between;
+    width: 100%; height: 100px; background: #000; color: #fff;
+    align-items: center; padding: 0 20px; box-sizing: border-box;
+}
+footer > h1 {}
+footer > h1 a {}
+footer > .copy {}
+footer > .sns {
+    display: flex; gap: 10px;
+}
+footer > .sns li {}
+footer > .sns li a {}
+footer > .sns li a img {}
+/* popup */
+.popup {
+    width: 500px; height: 250px;
+    background: #ffffff; border: 1px solid #000;
+    position: fixed; left: 50%; top: 50%; transform: translate(-50%,-50%);
+    padding: 25px; box-sizing: border-box;
+    display: none;
+}
+.popup.active {
+    display: block;
+}
+.popup > h2 {}
+.popup > p {}
+.popup > #close {
+    position: absolute; right: 25px; bottom: 25px;
+    cursor: pointer; padding: 10px 20px;
+}
